@@ -1,3 +1,3 @@
 from openai import OpenAI
 
-client = OpenAI(api_key="sk-xxx")
+client = OpenAI(api_key="")
