@@ -6,7 +6,7 @@ if __name__ == "__main__":
     caminho_pdf_saida_pdf = "curriculo_otimizado.pdf"
     caminho_doc_saida = "curriculo_otimizado.docx"
 
-    assistant_id = ""
+    # assistant_id = ""
 
     print("📥 Lendo currículo original...")
     texto = extrair_texto_pdf(caminho_pdf_entrada)
